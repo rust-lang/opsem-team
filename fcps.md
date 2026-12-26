@@ -33,6 +33,7 @@ standard library docs) are actually normative stable guarantees.
 - [UB does not time-travel](https://github.com/rust-lang/reference/pull/2320)
 - [Closures act like `MaybeDangling`](https://github.com/rust-lang/rust/pull/160745)
 - [References to enum fields can *transiently* change the discriminant](https://github.com/rust-lang/unsafe-code-guidelines/issues/621)
+- [Wide pointers with vtable metadata require that vtable to be for the right trait as part of their validity invariant](https://github.com/rust-lang/unsafe-code-guidelines/issues/516#issuecomment-8098235973)
 
 Also see [this automatically maintained list](https://github.com/search?q=org%3Arust-lang+label%3At-opsem+label%3Afinished-final-comment-period&type=pullrequests),
 which however might not be fully accurate.
